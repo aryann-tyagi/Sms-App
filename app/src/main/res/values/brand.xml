@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name" translatable="false">Foldnote</string>
+    <string name="autofill_name">Foldnote OTP</string>
+</resources>
